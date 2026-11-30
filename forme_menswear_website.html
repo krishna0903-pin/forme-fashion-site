@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORME — Modern Menswear</title>
+<meta name="description" content="Minimal men's outfit inspiration and curated wardrobe essentials.">
+<style>
+:root{--ink:#22221f;--muted:#77766f;--paper:#f7f6f2;--white:#fff;--sand:#e9e3d9;--line:#e4e1db;--accent:#8b735d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit}
+header{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#faf9f6;position:sticky;top:0;z-index:5}
+.logo{font-size:23px;letter-spacing:.22em;font-weight:700}.nav{display:flex;gap:28px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#555}.menu{display:none}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:560px;background:#e9e3d9}
+.hero-copy{padding:8vw 8vw 6vw;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1.08;margin:22px 0}.hero-copy p{max-width:420px;color:#65615b;line-height:1.7;font-size:15px}
+.cta{display:inline-block;margin-top:25px;border:1px solid var(--ink);padding:14px 22px;width:max-content;font-size:11px;letter-spacing:.15em;text-transform:uppercase;transition:.2s}.cta:hover{background:var(--ink);color:white}
+.hero-img{min-height:450px;background-image:url('https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1400&q=85');background-position:center;background-size:cover}
+.section{padding:70px 6vw}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}.section-head h2{font:400 clamp(28px,3vw,42px) Georgia,serif;margin:8px 0}.section-head p{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{background:white}.card-img{height:380px;background-size:cover;background-position:center}.card-body{padding:20px}.card-body h3{font:400 24px Georgia,serif;margin:5px 0 10px}.card-body p{font-size:13px;color:var(--muted);line-height:1.6}.card-body a{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;border-bottom:1px solid;padding-bottom:5px}
+.banner{background:#262622;color:white;padding:70px 6vw;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.banner h2{font:400 42px Georgia,serif;margin:10px 0}.banner p{color:#c5c4bd;line-height:1.7}.banner .cta{border-color:white}.banner .cta:hover{background:white;color:#222}
+.shop{background:#f0ede7}.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.item{background:white}.item img{width:100%;height:260px;object-fit:cover;display:block}.item div{padding:15px}.item h4{margin:0 0 8px;font-weight:500}.item small{color:var(--muted)}.item a{display:block;margin-top:14px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid;width:max-content;padding-bottom:4px}
+footer{padding:50px 6vw;background:#faf9f6;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p{font-size:13px;color:var(--muted);line-height:1.7;max-width:400px}.footlinks{display:flex;gap:22px;font-size:12px}.notice{font-size:11px;color:#777;margin-top:28px;line-height:1.6}
+@media(max-width:800px){header{padding:0 5vw}.nav{display:none}.menu{display:block;font-size:11px;letter-spacing:.12em}.hero{grid-template-columns:1fr}.hero-copy{padding:70px 7vw}.hero-img{min-height:420px}.section{padding:55px 5vw}.grid{grid-template-columns:1fr 1fr}.card-img{height:300px}.banner{grid-template-columns:1fr;padding:55px 7vw}.shop-grid{grid-template-columns:1fr 1fr}.item img{height:220px}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.card-img{height:400px}.shop-grid{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:8px}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#">FORME</a><nav class="nav"><a href="#collections">Collections</a><a href="#shop">Shop the look</a><a href="#about">About</a></nav><a class="menu" href="#collections">EXPLORE ↓</a></header>
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow">The modern wardrobe edit</div><h1>Less, but<br>better dressed.</h1><p>Thoughtful outfit inspiration and timeless essentials for a wardrobe that works every day. Discover understated style, one look at a time.</p><a class="cta" href="#collections">Explore the edit</a></div>
+<div class="hero-img" role="img" aria-label="Minimal menswear editorial"></div>
+</section>
+<section class="section" id="collections"><div class="section-head"><div><div class="eyebrow">Curated style</div><h2>Outfit collections</h2></div><p>Easy formulas. Timeless pieces.</p></div>
+<div class="grid">
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85')"></div><div class="card-body"><div class="eyebrow">01 · Everyday</div><h3>Quiet essentials</h3><p>Relaxed layers, clean lines and versatile neutrals for everyday wear.</p><a href="#shop">Explore look ↗</a></div></article>
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78a?auto=format&fit=crop&w=900&q=85')"></div><div class="card-body"><div class="eyebrow">02 · Smart casual</div><h3>Soft tailoring</h3><p>Easy structure and polished pieces that don't feel overdressed.</p><a href="#shop">Explore look ↗</a></div></article>
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=900&q=85')"></div><div class="card-body"><div class="eyebrow">03 · Cold weather</div><h3>Winter layers</h3><p>Warm textures, practical layers and a calm winter palette.</p><a href="#shop">Explore look ↗</a></div></article>
+</div></section>
+<section class="banner" id="about"><div><div class="eyebrow" style="color:#c6b29d">A considered closet</div><h2>Style isn't more.<br>It's choosing well.</h2></div><div><p>FORME is a personal edit of outfit ideas and wardrobe staples — made to help you put together simple, versatile looks without overthinking it. Explore ideas, find the pieces, and make them your own.</p><a class="cta" href="#shop">Shop featured pieces</a></div></section>
+<section class="section shop" id="shop"><div class="section-head"><div><div class="eyebrow">The essentials</div><h2>Shop the look</h2></div><p>Product links are placeholders for now.</p></div>
+<div class="shop-grid">
+<div class="item"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85" alt="Neutral basic tee"><div><h4>Essential cotton tee</h4><small>Everyday · Neutral</small><a href="#" target="_blank" rel="noopener">View item ↗</a></div></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=700&q=85" alt="Classic trousers"><div><h4>Classic straight trousers</h4><small>Wardrobe staple</small><a href="#" target="_blank" rel="noopener">View item ↗</a></div></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85" alt="Casual sneakers"><div><h4>Clean everyday sneakers</h4><small>Footwear · Minimal</small><a href="#" target="_blank" rel="noopener">View item ↗</a></div></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=700&q=85" alt="Overshirt"><div><h4>Textured overshirt</h4><small>Layering · Neutral</small><a href="#" target="_blank" rel="noopener">View item ↗</a></div></div>
+</div><p class="notice">Affiliate disclosure: Some links may be affiliate links. If you purchase through them, we may earn a commission at no additional cost to you. Replace this disclosure and placeholder product links with your own details before publishing.</p></section>
+<footer><div class="foot"><div><a class="logo" href="#">FORME</a><p>Modern menswear inspiration. A considered edit of everyday style and timeless wardrobe essentials.</p></div><div class="footlinks"><a href="#about">About</a><a href="mailto:hello@example.com">Contact</a><a href="#">Privacy</a></div></div><div class="notice">© 2026 FORME. All rights reserved. · Replace brand, contact and legal details before launch.</div></footer>
+</body></html>
